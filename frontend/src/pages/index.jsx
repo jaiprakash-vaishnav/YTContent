@@ -1,7 +1,5 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import styles from "@/styles/Home.module.css";
-import {useRouter} from "next/router";
-import User from "@/layout/client/index.jsx";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
